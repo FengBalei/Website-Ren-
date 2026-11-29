@@ -1,10 +1,4 @@
-/* ── ACTIVE NAV ── */
-.nav-links a.active {
-  color: var(--gold);
-}
-.nav-links a.active::after {
-  width: 100%;
-}
+
 
 /* ── PAGE HERO ── */
 .page-hero {
@@ -27,11 +21,6 @@
   color: var(--white);
   line-height: 1.15;
   margin-bottom: 1.2rem;
-}
-
-.page-hero h1 em {
-  font-style: italic;
-  color: var(--gold-light);
 }
 
 .page-hero p {
