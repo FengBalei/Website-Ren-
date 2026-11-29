@@ -26,7 +26,7 @@ html {
 }
 
 body {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Josefin Sans', sans-serif;
   background-color: var(--dark);
   color: var(--text);
   line-height: 1.7;
@@ -39,7 +39,6 @@ nav {
   left: 0;
   right: 0;
   z-index: 1000;
-  /* background: rgba(10, 10, 10, 0.95); */
   backdrop-filter: blur(8px);
   border-bottom: 1px solid rgba(201, 168, 76, 0.25);
   display: flex;
@@ -140,14 +139,17 @@ nav {
   font-size: clamp(1.8rem, 6vw, 3.5rem);
 }
 
-.hero .section-subtitle {
-  color: var(--muted);
+.section-subtitle {
+  color: var(--text);
   font-size: 0.95rem;
   max-width: 520px;
-  margin-bottom: 3.5rem;
+  margin-bottom: 0.1rem;
   font-weight: 300;
 }
 
+.subtitle {
+  margin-bottom: 2.5rem;
+}
 
 .btn-gold {
   display: inline-block;
@@ -186,14 +188,6 @@ section {
   font-size: clamp(1.8rem, 3.5vw, 2.8rem);
   color: var(--white);
   margin-bottom: 1rem;
-}
-
-.section-subtitle {
-  color: var(--muted);
-  font-size: 0.95rem;
-  max-width: 520px;
-  margin-bottom: 3.5rem;
-  font-weight: 300;
 }
 
 /* ── SERVICES TILES ── */
@@ -282,14 +276,14 @@ section {
 
 /* ── CONTACT SECTION ── */
 #contact {
-  background: var(--dark);
+  background: var(--darker);
 }
 
-.contact-wrapper {
+.contact-grid {
   display: grid;
-  grid-template-columns: 1fr 1.4fr;
-  gap: 4rem;
-  align-items: start;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
 }
 
 .contact-info h3 {
@@ -441,9 +435,8 @@ footer {
 }
 
 /* ── REVIEWS ── */
-.reviews-section {
+#reviews {
   background: var(--dark);
-  padding: 90px 5%;
 }
 
 .reviews-grid {
@@ -556,4 +549,99 @@ footer {
     flex-direction: column;
     align-items: center;
     margin-bottom: 3rem;
+}
+
+/* ── INFO KOLOM ── */
+.contact-info-col {
+  display: flex;
+  flex-direction: row;
+  gap: 2.5rem;
+}
+
+.contact-info-block,
+.contact-hours-block {
+  background: var(--card-bg);
+  border: 1px solid rgba(201, 168, 76, 0.15);
+  padding: 2rem;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  color: var(--text);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.contact-detail:last-child {
+  margin-bottom: 0;
+}
+
+.contact-icon svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--gold);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* ── OPENINGSUREN ── */
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.hours-table tr {
+  border-bottom: 1px solid rgba(201, 168, 76, 0.08);
+}
+
+.hours-table td {
+  padding: 0.6rem 0;
+  color: var(--text);
+}
+
+.hours-table td:last-child {
+  text-align: right;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.hours-table .closed-row td {
+  color: var(--muted);
+}
+
+.hours-table .closed-row td:last-child {
+  color: var(--muted);
+}
+
+.hours-note {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ── SLUITINGSDAGEN ── */
+.closing-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.closing-list li {
+  font-size: 0.88rem;
+  color: var(--text);
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.06);
+}
+
+.closing-list li::before {
+  content: '—';
+  color: var(--gold);
+  margin-right: 0.6rem;
 }
