@@ -6,41 +6,6 @@
   width: 100%;
 }
 
-/* ── PAGE HERO ── */
-.page-hero {
-  min-height: 50vh;
-  background: var(--darker);
-  /* background:
-    linear-gradient(to bottom, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.6) 100%),
-    url('https://images.unsplash.com/photo-1477517787936-70ba786643fd?w=1600&q=80&auto=format&fit=crop')
-    center/cover no-repeat; */
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 100px 5% 60px;
-}
-
-.page-hero h1 {
-  font-family: 'Josefin Sans', sans-serif;
-  font-size: clamp(2.2rem, 5vw, 4rem);
-  color: var(--white);
-  line-height: 1.15;
-  margin-bottom: 1.2rem;
-}
-
-.page-hero h1 em {
-  font-style: italic;
-  color: var(--gold-light);
-}
-
-.page-hero p {
-  max-width: 580px;
-  font-size: 1rem;
-  color: rgba(255,255,255,0.75);
-  font-weight: 300;
-}
 
 /* ── INTRO BANNER ── */
 .intro-banner {
@@ -162,39 +127,6 @@ url('../images/Herst_Machine.jpg')
   flex-shrink: 0;
 }
 
-
-/* ── CTA SECTIE ── */
-.cta-section {
-  background: var(--darker);
-  padding: 90px 5%;
-  text-align: center;
-  border-top: 1px solid rgba(201, 168, 76, 0.15);
-}
-
-.cta-text {
-  color: var(--muted);
-  font-size: 0.95rem;
-  font-weight: 300;
-  max-width: 500px;
-  margin: 0 auto 2.5rem;
-  line-height: 1.8;
-}
-
-/* ── RESPONSIVE ── */
-@media (max-width: 768px) {
-  .intro-banner {
-    grid-template-columns: 1fr;
-  }
-  .intro-banner-img {
-    min-height: 260px;
-  }
-  .repair-grid {
-    grid-template-columns: 1fr;
-  }
-  .reviews-grid {
-    grid-template-columns: 1fr;
-  }
-}
 
 /* ══ GALERIJ ══ */
 .gallery-section {
